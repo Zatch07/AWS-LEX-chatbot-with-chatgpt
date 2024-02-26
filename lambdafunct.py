@@ -1,6 +1,11 @@
 import json
 import openai
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def lambda_handler(event, context):
     user_query = event['currentIntent']['slots']['QuerySlot']  # Assume you have a slot for the user query
 
